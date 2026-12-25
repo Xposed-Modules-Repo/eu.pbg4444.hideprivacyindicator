@@ -10,7 +10,7 @@ Android still records which apps use these permissions, so the privacy dashboard
 
 libxposed API 102 - Android SDK 37
 
-Written for SystemUI 17.99.02 (ColorOS 17.0.1.202, OnePlus 13).
+Written against ColorOS 17.0.1.202 EU (System UI 17.99.02)
 
 ## Usage
 
